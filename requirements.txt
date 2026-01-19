@@ -1,0 +1,29 @@
+# Core dependencies with compatible versions
+sentence-transformers>=2.3.0
+chromadb>=0.4.18
+gitpython>=3.1.40
+tqdm>=4.66.1
+
+# HuggingFace dependencies (compatible versions)
+transformers>=4.35.0
+huggingface_hub>=0.20.0
+
+# LangChain for advanced text splitting
+langchain>=0.1.0
+langchain-text-splitters>=0.0.1
+
+# LLM providers
+google-generativeai>=0.3.2
+openai>=1.6.1
+
+# Streamlit UI
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+
+# Additional utilities
+numpy>=1.24.0
+torch>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
